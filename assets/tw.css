@@ -670,3 +670,11 @@ body{background:#06080a}
 @media (max-width:760px){
  .gate-beam{top:0!important;bottom:0!important;left:0!important;right:0!important;width:auto!important;height:2px!important;transform:translate3d(0,var(--gy,50%),0)}
 }
+
+/* legibility floor, 29 Nov 2026: nothing below 11px, labels at 12px */
+.o-eyeline{font-size:11px;letter-spacing:.09em}
+.gl-in,.gl-gate,.gl-out,.lum-live,.folio-number,.folio-scene-label,.folio-stage-boundary,.folio-scene-edge,.cinema-story-kicker,.cinema-stage-micro,.cinema-full-wordmark,.cinema-chapter-index,.statement-index,.result-label,.note-no,.note-meta,.notes-search,.foot-h,.fine,.mono{font-size:12px}
+.eyebrow{font-size:12px}
+/* hard floor: labels cannot drop below 12px (11px only for the desk-card eyeline) */
+.o-eyeline{font-size:11px!important}
+.gl-in,.gl-gate,.gl-out,.lum-live,.folio-number,.folio-scene-label,.folio-stage-boundary,.folio-scene-edge,.cinema-story-kicker,.cinema-stage-micro,.cinema-full-wordmark,.cinema-chapter-index,.statement-index,.result-label,.note-no,.note-meta,.notes-search,.foot-h,.fine,.mono,.eyebrow,.is-current,.bill,.o-terms,.o-note,.o-after{font-size:12px!important}
