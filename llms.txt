@@ -1,4 +1,4 @@
-# Twinthos: AI security and digital employees
+# Twinthos: named operational desks, managed AI employees, AI security
 
 > Twinthos focuses on AI security and builds managed AI workflows for businesses. Each deployment has a written job, explicitly approved tools and access, recorded actions, and rules for human escalation. The aim is to remove repetitive operational work while leaving important decisions with people.
 
@@ -18,7 +18,8 @@ Public service pages below are authoritative. This text file is optional machine
 
 ## Prices and scope (consult service pages for current terms)
 - Operations Audit: £999 one-off. A written process assessment and plan; it does not include production deployment. https://twinthos.com/operations-audit/
-- Managed digital employee: £3,500 per month for one agreed workflow, with a three-month minimum; exact scope and any third-party costs are set out in the proposal. https://twinthos.com/pricing/
+- Desks: four named jobs are defined and priced per desk or per completed item: the arrears chase (£1,250/month, or 1.5% of sums recovered), the compliance file (£1,500/month), the referencing desk (£12 per completed reference), the supplier invoice run (£1,000/month). https://twinthos.com/desks/
+- Managed desk: £3,500 per month is the ceiling for one agreed job with full maintenance and a three-month minimum; the four defined desks are priced lower. Exact scope and any third-party costs are set out in the proposal. https://twinthos.com/pricing/
 - A customer does not have to purchase the Operations Audit before discussing the managed service. https://twinthos.com/faq/
 
 ## Key official pages

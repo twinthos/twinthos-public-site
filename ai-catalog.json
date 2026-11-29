@@ -3,9 +3,44 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "url": "https://twinthos.com/",
-  "description": "Twinthos focuses on AI security and managed digital employees, combining company knowledge, approved tools and defined responsibilities.",
-  "updated": "2026-11-08",
-  "audience": "Businesses evaluating managed agents, company knowledge and AI security",
+  "description": "Twinthos runs named operational desks: one defined job, priced before it starts, executed by a managed AI employee inside the client's existing tools, with an evidence pack for every item closed.",
+  "updated": "2026-11-29",
+  "audience": "UK firms with repetitive, checked, regulated back-office work: property management, recruitment, professional services",
+  "desks": [
+    {
+      "name": "The arrears chase",
+      "job": "Every overdue rent chased on the day it is due, promises logged, escalation routed to a named human",
+      "priceFrom": 1250,
+      "currency": "GBP",
+      "billing": "monthly",
+      "alternativeBilling": "1.5% of sums recovered",
+      "url": "https://twinthos.com/desks/"
+    },
+    {
+      "name": "The compliance file",
+      "job": "One register of gas, electric, EPC, alarm, right-to-rent and deposit dates per unit, with the evidence pack produced on demand",
+      "priceFrom": 1500,
+      "currency": "GBP",
+      "billing": "monthly",
+      "url": "https://twinthos.com/desks/"
+    },
+    {
+      "name": "The referencing desk",
+      "job": "Employer and previous-landlord references requested, chased, checked against written criteria and filed",
+      "price": 12,
+      "currency": "GBP",
+      "billing": "per completed reference",
+      "url": "https://twinthos.com/desks/"
+    },
+    {
+      "name": "The supplier invoice run",
+      "job": "Supplier invoices matched to purchase order and delivery, exceptions named, payment run prepared for one human signature",
+      "priceFrom": 1000,
+      "currency": "GBP",
+      "billing": "monthly",
+      "url": "https://twinthos.com/desks/"
+    }
+  ],
   "services": [
     {
       "name": "Operations Audit",
@@ -16,12 +51,12 @@
       "url": "https://twinthos.com/operations-audit/"
     },
     {
-      "name": "Managed digital employee",
+      "name": "Managed desk, one named job",
       "price": 3500,
       "currency": "GBP",
       "billing": "monthly",
       "minimumTermMonths": 3,
-      "scope": "One agreed workflow, configured and managed, subject to proposal and approved integrations",
+      "scope": "One agreed job, configured and managed, subject to proposal and approved integrations. Lower per-desk prices apply to the four defined desks.",
       "url": "https://twinthos.com/pricing/"
     },
     {
@@ -34,6 +69,7 @@
     "Approved systems only",
     "Human review of consequential actions",
     "Integration availability varies",
+    "Regulated work is taken on only after a written scope review",
     "Actual performance depends on workflow and deployment"
   ],
   "officialAnswers": "https://twinthos.com/faq/",
