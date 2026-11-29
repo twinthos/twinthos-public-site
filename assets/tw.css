@@ -728,3 +728,6 @@ body{background:#06080a}
 /* scrim above the canvas, copy above both; dial the field back on narrow screens */
 .phead::before,.editorial-hero::before{z-index:1}
 @media (max-width:1100px){.gate-cv{opacity:.55}}
+
+/* final label floor: every one of the 39 sub-12px declarations, capped */
+.o-eyeline,.tool-tags span,.demo-top .mono,.demo-top>span:last-child,.foot-base,.notes-head .mono,.note-filters button,.article-meta,.article-toc .eyebrow,.statement-index,.folio-number,.folio-scene-label,.folio-stage-boundary,.folio-scene-edge,.cinema-stage-micro,.cinema-stage-mark .cinema-full-wordmark,.cinema-story-trail span,.gl-in,.gl-gate,.gl-out,.editorial-hero .eyebrow,.editorial-hero-foot{font-size:12px!important}
