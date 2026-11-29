@@ -718,16 +718,7 @@ body{background:#06080a}
 .o-own{border-top-color:#5a6680}
 .phead h1{font-size:clamp(52px,6.4vw,98px);line-height:.94;letter-spacing:-.045em}
 
-/* hero paint order: keep the gate canvas behind the copy, never over it */
-.phead,.editorial-hero,section.gate-on{isolation:isolate}
-.phead .wrap,.editorial-hero .wrap,.editorial-hero-content,.editorial-hero-bottom,.phead>div{position:relative;z-index:2}
-.phead .gate-cv,.editorial-hero .gate-cv,.phead canvas,.editorial-hero canvas{z-index:0}
-.gate-legend,.gate-beam{z-index:1;pointer-events:none}
-.phead h1,.phead .lede,.phead .eyebrow,.editorial-hero h1,.hero-price,.editorial-hero-foot{opacity:1!important}
 
-/* scrim above the canvas, copy above both; dial the field back on narrow screens */
-.phead::before,.editorial-hero::before{z-index:1}
-@media (max-width:1100px){.gate-cv{opacity:.55}}
 
 /* final label floor: every one of the 39 sub-12px declarations, capped */
 .o-eyeline,.tool-tags span,.demo-top .mono,.demo-top>span:last-child,.foot-base,.notes-head .mono,.note-filters button,.article-meta,.article-toc .eyebrow,.statement-index,.folio-number,.folio-scene-label,.folio-stage-boundary,.folio-scene-edge,.cinema-stage-micro,.cinema-stage-mark .cinema-full-wordmark,.cinema-story-trail span,.gl-in,.gl-gate,.gl-out,.editorial-hero .eyebrow,.editorial-hero-foot{font-size:12px!important}
@@ -737,3 +728,23 @@ li em,.gate-legend em,.note-card em,.cinema em,.folio em{font-size:12px!importan
 
 /* span labels: final floor */
 .brain-manifest>div span,.operating-steps li>span,.editorial-note-pair a>span,.cinema-current>span,.cinema-current span,.tool-tags span{font-size:12px!important}
+
+/* hero foot must not depend on an entrance animation */
+.editorial-hero-foot{opacity:1!important}
+
+/* keep the particle field from crowding the copy on narrow screens */
+@media (max-width:1100px){
+  .gate-cv{opacity:.5}
+}
+
+/* the scroll reveal must not be able to leave copy dimmed */
+.wrap.is-visible{opacity:1}
+@media (prefers-reduced-motion:reduce){.wrap,.is-visible{opacity:1!important;transition:none!important;animation:none!important}}
+
+/* copy sits above the decorative canvas, in that order and no other */
+.phead .wrap,.editorial-hero .wrap,.editorial-hero-content,.editorial-hero-bottom{position:relative;z-index:1}
+.phead canvas,.editorial-hero canvas{z-index:0}
+
+
+/* hero copy must not fade: transitions outrank !important, so remove the transition too */
+.phead .wrap,.editorial-hero .wrap,.editorial-hero-content,.editorial-hero-bottom{opacity:1!important;transition:none!important}
