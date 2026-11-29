@@ -678,3 +678,53 @@ body{background:#06080a}
 /* hard floor: labels cannot drop below 12px (11px only for the desk-card eyeline) */
 .o-eyeline{font-size:11px!important}
 .gl-in,.gl-gate,.gl-out,.lum-live,.folio-number,.folio-scene-label,.folio-stage-boundary,.folio-scene-edge,.cinema-story-kicker,.cinema-stage-micro,.cinema-full-wordmark,.cinema-chapter-index,.statement-index,.result-label,.note-no,.note-meta,.notes-search,.foot-h,.fine,.mono,.eyebrow,.is-current,.bill,.o-terms,.o-note,.o-after{font-size:12px!important}
+
+/* design pass 29 Nov 2026: one label token, real mono, measure caps, hero fold */
+@font-face{font-family:'Desk Mono';src:url('/assets/fonts/jb-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Desk Mono';src:url('/assets/fonts/jb-500.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{--label:#b7c1cc;--mono:'Desk Mono',ui-monospace,SFMono-Regular,Consolas,monospace}
+.mono,.eyebrow,.o-eyeline,.hero-price,.editorial-hero-foot,.bill,.foot-h,.note-meta,.notes-search,.statement-index,.cinema-chapter-index,.result-label,.gl-in,.gl-gate,.gl-out,.cinema-story-trail span,.cinema-stage-top,.lum-live,.folio-number,.folio-scene-label,.folio-stage-boundary{font-family:var(--mono)}
+.eyebrow,.mono,.o-eyeline,.phead .eyebrow,.statement-index,.path .mono,.editorial-note-pair a>span{color:var(--label)}
+.o-eyeline{font-size:12px;line-height:1.5;letter-spacing:.1em;gap:18px}
+.cinema-story-trail span{font-size:12px;letter-spacing:.06em}
+.cinema-stage-top{font-size:12px;letter-spacing:.1em}
+.bill{font-size:14px!important;color:#c9d3de;margin-left:14px}
+.o-terms{font-size:13.5px!important;line-height:1.65;max-width:58ch;border-top:1px solid rgba(205,211,225,.18);padding-top:16px;margin-top:16px}
+.o-note{font-size:13px!important;line-height:1.6;max-width:60ch}
+.o-after{font-size:14px!important}
+.fine{font-size:14px!important;line-height:1.6;max-width:78ch}
+.o-desc{max-width:62ch}
+.o-list{max-width:58ch}
+.o-name + .o-desc{margin-top:14px}
+.qa-a p{max-width:32em}
+.note-card .deck{max-width:31em}
+.phead .lede{text-wrap:balance}
+.offer-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.d2{letter-spacing:-.038em}
+.o-name{letter-spacing:-.02em;line-height:1.06}
+.amt{letter-spacing:-.045em}
+.editorial-hero h1{font-size:clamp(64px,min(9.2vw,13vh),146px)}
+.editorial-hero::before{background:linear-gradient(90deg,rgba(5,7,10,.94) 0%,rgba(5,7,10,.88) 46%,rgba(5,7,10,.38) 76%,rgba(5,7,10,0) 100%),linear-gradient(0deg,#05070bf0 1%,transparent 49%),linear-gradient(160deg,#2049af14,transparent 65%)}
+.hero-price{font-size:15px;font-weight:500;letter-spacing:.05em;color:#fff;text-shadow:0 1px 3px #05070b,0 0 12px #05070b}
+.editorial-hero-foot{opacity:1!important;font-size:12px}
+.nav{background:#05070bfc}
+.nav-links a{font-size:14px}
+.site-scroll-progress{background:linear-gradient(90deg,#8d9aa8,#e7edf2);box-shadow:none;z-index:30}
+.cinema-chapter:not(.is-active){opacity:.88}
+.offer .o-list,.offer .o-terms{list-style:none;padding-left:0}
+.offer .o-list li,.offer .o-terms li{position:relative;padding-left:20px}
+.offer .o-list li::before,.offer .o-terms li::before{content:'';position:absolute;left:0;top:.72em;width:6px;height:1px;background:#7c8798}
+.offer{border-top-color:rgba(205,211,225,.55)}
+.o-own{border-top-color:#5a6680}
+.phead h1{font-size:clamp(52px,6.4vw,98px);line-height:.94;letter-spacing:-.045em}
+
+/* hero paint order: keep the gate canvas behind the copy, never over it */
+.phead,.editorial-hero,section.gate-on{isolation:isolate}
+.phead .wrap,.editorial-hero .wrap,.editorial-hero-content,.editorial-hero-bottom,.phead>div{position:relative;z-index:2}
+.phead .gate-cv,.editorial-hero .gate-cv,.phead canvas,.editorial-hero canvas{z-index:0}
+.gate-legend,.gate-beam{z-index:1;pointer-events:none}
+.phead h1,.phead .lede,.phead .eyebrow,.editorial-hero h1,.hero-price,.editorial-hero-foot{opacity:1!important}
+
+/* scrim above the canvas, copy above both; dial the field back on narrow screens */
+.phead::before,.editorial-hero::before{z-index:1}
+@media (max-width:1100px){.gate-cv{opacity:.55}}
