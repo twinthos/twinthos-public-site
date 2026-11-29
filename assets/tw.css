@@ -734,3 +734,6 @@ body{background:#06080a}
 
 /* chips and inline emphasis floor */
 li em,.gate-legend em,.note-card em,.cinema em,.folio em{font-size:12px!important}
+
+/* span labels: final floor */
+.brain-manifest>div span,.operating-steps li>span,.editorial-note-pair a>span,.cinema-current>span,.cinema-current span,.tool-tags span{font-size:12px!important}
