@@ -30,6 +30,7 @@ def main():
     paths = [Path(x.decode("utf-8")) for x in raw.split(b"\0") if x]
     findings = 0
     pdfs = 0
+    counts = {"private_path": 0, "unreadable_file": 0, "pdf_extraction_failed": 0, "credential_pattern": 0}
     for rel in paths:
         file = ROOT / rel
         parts = [p.casefold() for p in rel.parts]
@@ -38,9 +39,11 @@ def main():
                 or rel.suffix.lower() in PRIVATE_SUFFIXES
                 or any(p in {"secrets", "credentials", "backups", "__pycache__"} for p in parts)):
             findings += 1
+            counts["private_path"] += 1
             continue
         if not file.is_file():
             findings += 1
+            counts["unreadable_file"] += 1
             continue
         data = file.read_bytes()
         if rel.suffix.lower() == ".pdf":
@@ -50,11 +53,14 @@ def main():
                 data += extracted.stdout
             except (OSError, subprocess.SubprocessError):
                 findings += 1
+                counts["pdf_extraction_failed"] += 1
                 continue
         if any(re.search(pattern, data) for pattern in PATTERNS):
             findings += 1
+            counts["credential_pattern"] += 1
     print(f"Checked {len(paths)} tracked files, including {pdfs} PDF text extractions.")
     print(f"Potential private-file/credential findings or unreadable files: {findings}")
+    print(f"Finding categories (counts only): {counts}")
     print("Limit: no guarantee about personal data, image pixels, metadata or Git history.")
     return int(findings != 0)
 
