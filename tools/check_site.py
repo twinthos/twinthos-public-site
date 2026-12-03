@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Static checks for the published site: every page parses, every internal link
-resolves, no page is orphaned from the rest. No network, no dependencies.
+and local HTML fragment resolves. External URLs, browser interactions and form delivery are outside scope. No network, no dependencies.
 
 Exit code 0 when clean, 1 when something is broken.
 """
@@ -42,22 +42,25 @@ def pages() -> list[Path]:
 
 
 def resolves(target: str, source: Path) -> bool:
-    if target.startswith(EXTERNAL) or target.startswith("#"):
+    if target.startswith(EXTERNAL):
         return True
     split = urlsplit(target)
     rel = unquote(split.path)
-    if not rel:
-        return True
     base = ROOT if rel.startswith("/") else source.parent
-    candidate = (base / rel.lstrip("/")).resolve()
-    if not str(candidate).startswith(str(ROOT)):
+    candidate = (base / rel.lstrip("/")).resolve() if rel else source
+    if not candidate.is_relative_to(ROOT):
         return False
     if candidate.is_dir():
-        return (candidate / "index.html").exists()
-    if candidate.exists():
-        return True
-    # extensionless route: /notes/foo -> /notes/foo/index.html
-    return (candidate / "index.html").exists()
+        candidate = candidate / "index.html"
+    elif not candidate.exists():
+        candidate = candidate / "index.html"
+    if not candidate.is_file():
+        return False
+    if split.fragment and candidate.suffix.lower() == ".html":
+        parser = Links()
+        parser.feed(candidate.read_text(encoding="utf-8"))
+        return unquote(split.fragment) in parser.ids
+    return True
 
 
 def main() -> int:
