@@ -20,4 +20,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/check_site.py
+      - name: Ensure PDF text extraction is available
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq poppler-utils
+          fi
       - run: python tools/check_privacy.py
