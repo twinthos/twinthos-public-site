@@ -20,3 +20,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/check_site.py
+      - run: python tools/check_privacy.py
