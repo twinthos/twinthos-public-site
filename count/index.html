@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Name the job that keeps coming back · Twinthos</title>
+<meta name="description" content="Send one recurring job. Get back one page: the steps, the hours it eats, what it costs at your own rate, and what to hand over first. Two working days, no charge, no call required.">
+<link rel="canonical" href="https://twinthos.com/count/">
+<meta name="theme-color" content="#05070B">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Twinthos">
+<meta property="og:url" content="https://twinthos.com/count/">
+<meta property="og:title" content="Name the job that keeps coming back">
+<meta property="og:description" content="One page back: the steps, the hours, the cost at your rate, and what to hand over first. Two working days. No charge.">
+<style>
+  @font-face{font-family:"Inter Tight";src:url("/assets/fonts/InterTight-normal-400-700.woff2") format("woff2");font-weight:400 700;font-display:swap}
+  :root{
+    --bg:#05070b; --panel:#0b0e14; --ink:#f4f6fb; --muted:#a7b1c2;
+    --line:#2b3242; --accent:#9db2ff; --accent-ink:#0a1020; --signal:#8fd8b0;
+    --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{font-weight:600;letter-spacing:.22em;font-size:14px;color:var(--ink);text-decoration:none}
+  .bar a.back{font-size:14px;color:var(--muted);text-decoration:none}
+  .bar a.back:hover{color:var(--ink)}
+  .hero{padding:clamp(44px,7vw,96px) 0 clamp(28px,4vw,48px)}
+  .kicker{margin:0 0 22px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:0 0 22px;font-size:clamp(38px,6.2vw,74px);line-height:1.02;letter-spacing:-.025em;font-weight:600;max-width:16ch}
+  .lede{margin:0;font-size:clamp(19px,2.2vw,24px);line-height:1.45;color:var(--muted);max-width:46ch}
+  .lede b{color:var(--ink);font-weight:500}
+  .grid{display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,56px);align-items:start;
+    padding:clamp(20px,4vw,40px) 0 clamp(56px,8vw,96px)}
+  @media(min-width:920px){.grid{grid-template-columns:1.05fr .95fr}}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0 0 30px}
+  .facts div{background:var(--bg);padding:18px 16px}
+  .facts dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  .facts dd{margin:0;font-size:20px;font-weight:600}
+  h2{font-size:clamp(20px,2.4vw,24px);margin:0 0 14px;letter-spacing:-.01em}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{position:relative;padding:0 0 16px 44px;color:var(--muted);counter-increment:s}
+  ol.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:2px;
+    font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:600}
+  ol.steps li b{display:block;color:var(--ink);font-weight:500}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;
+    padding:clamp(22px,3vw,32px);position:sticky;top:24px}
+  @media(max-width:919px){.card{position:static}}
+  .card h2{margin-bottom:6px}
+  .card p.sub{margin:0 0 22px;color:var(--muted);font-size:16px}
+  label{display:block;font-size:14px;letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
+  input,textarea{width:100%;background:#080b11;border:1px solid var(--line);border-radius:11px;
+    color:var(--ink);font:inherit;font-size:17px;padding:14px 15px;transition:border-color .15s}
+  input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+  textarea{min-height:112px;resize:vertical}
+  .field{margin:0 0 18px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:520px){.row{grid-template-columns:1fr}.facts dd{font-size:17px}.facts div{padding:15px 12px}}
+  button{width:100%;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);
+    font:inherit;font-size:18px;font-weight:600;padding:17px 20px;cursor:pointer;
+    transition:transform .12s ease,filter .15s}
+  button:hover{filter:brightness(1.06)}
+  button:active{transform:translateY(1px)}
+  button[disabled]{opacity:.6;cursor:progress}
+  .micro{margin:14px 0 0;font-size:14px;color:var(--muted);line-height:1.5}
+  .alt{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .alt a{color:var(--ink)}
+  .msg{margin:16px 0 0;padding:14px 16px;border-radius:11px;font-size:15px;display:none}
+  .msg.ok{display:block;background:#0e2018;border:1px solid #2b6b4b;color:var(--signal)}
+  .msg.err{display:block;background:#221114;border:1px solid #6b2b34;color:#ffb3bd}
+  .nots{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0}
+  .nots div{background:var(--bg);padding:18px 20px;color:var(--muted);font-size:17px}
+  .nots b{color:var(--ink);font-weight:500}
+  .band{border-top:1px solid var(--line);padding:clamp(40px,6vw,64px) 0}
+  .band-grid{display:grid;grid-template-columns:1fr;gap:28px}
+  @media(min-width:860px){.band-grid{grid-template-columns:1fr 1fr;gap:56px}}
+  .price{font-size:clamp(34px,5vw,52px);font-weight:600;letter-spacing:-.02em;line-height:1}
+  .price small{display:block;font-size:15px;font-weight:400;letter-spacing:0;color:var(--muted);margin-top:10px}
+  footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:14px}
+  footer p{margin:0 0 8px;max-width:62ch}
+  footer a{color:var(--muted)}
+  .skip{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<a class="skip" href="#form">Skip to the form</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">TWINTHOS</a>
+    <a class="back" href="/">twinthos.com</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">The one job count</p>
+    <h1>Name the job that keeps coming back.</h1>
+    <p class="lede">I will send back one page: the steps it takes today, <b>the hours it eats each month</b>, what that costs at your own rate, and the one thing to hand over first. Two working days. No charge. No call required.</p>
+  </section>
+
+  <section class="grid">
+    <div>
+      <dl class="facts">
+        <div><dt>You send</dt><dd>One job</dd></div>
+        <div><dt>You get</dt><dd>One page</dd></div>
+        <div><dt>Back in</dt><dd>2 days</dd></div>
+      </dl>
+
+      <h2>What the page shows</h2>
+      <ol class="steps">
+        <li><b>The job as it runs now</b>Every step from arrival to done, including the waiting.</li>
+        <li><b>The hours</b>Per week and per month, counted from the steps, not estimated from a brochure.</li>
+        <li><b>The cost</b>The same hours at the rate your team is actually paid.</li>
+        <li><b>The first thing to hand over</b>One job, why that one, and what your team still decides.</li>
+      </ol>
+
+      <div class="nots" style="margin-top:28px">
+        <div><b>Not</b> a sales deck, a demo or a webinar.</div>
+        <div><b>Not</b> a promise of savings before anything is measured.</div>
+        <div><b>If it should not be automated</b>, the page says so and that is the whole answer.</div>
+      </div>
+    </div>
+
+    <div class="card" id="form">
+      <h2>Send the job</h2>
+      <p class="sub">Plain words are fine. “Re-typing orders from email into the system” is enough.</p>
+      <form id="countForm" action="https://formsubmit.co/twinthos@agentmail.to" method="POST">
+        <input type="hidden" name="_subject" value="One-job count request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://twinthos.com/thankyou/">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="source" id="fSource" value="">
+        <input type="hidden" name="utm_campaign" id="fCampaign" value="">
+
+        <div class="field">
+          <label for="job">The job that repeats</label>
+          <textarea id="job" name="job" required minlength="10" placeholder="For example: reading supplier invoices from email and typing them into Sage, about 60 a week."></textarea>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="email">Where to send the page</label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@firm.co.uk">
+          </div>
+          <div class="field">
+            <label for="org">Firm (optional)</label>
+            <input id="org" name="organisation" autocomplete="organization" placeholder="Firm name">
+          </div>
+        </div>
+        <button type="submit" id="sendBtn">Send me the count</button>
+        <p class="micro">A person reads this, not a bot. You get a reply within two working days. No list, no sequence, no follow-up you did not ask for.</p>
+        <p class="alt">Rather write an email? <a href="mailto:twinthos@agentmail.to?subject=One-job%20count">twinthos@agentmail.to</a></p>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="band-grid">
+      <div>
+        <h2>If the count is worth acting on</h2>
+        <p style="color:var(--muted);margin:0">The next step is the five-day operations audit. It maps the work properly, ranks what to hand over, and prices each job. It is a written plan you keep, whether or not you work with me.</p>
+      </div>
+      <div>
+        <p class="price">£999<small>Five-day audit, excluding VAT. Credited in full against the first month if you go ahead within thirty days of receiving it.</small></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Twinthos</strong> is a trading name of Tyson Mandela, Bath, England. Contact: <a href="mailto:twinthos@agentmail.to">twinthos@agentmail.to</a>.</p>
+    <p>What you send is used to prepare the count and reply to you. It is not sold, shared or added to a marketing list. Details in the <a href="/privacy/">privacy notice</a>. If you want your details removed, say so in one line and they are deleted.</p>
+    <p>© 2026 Twinthos · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var src = params.get('src') || params.get('utm_source') || '';
+  var camp = params.get('utm_campaign') || '';
+  try {
+    if (src) sessionStorage.setItem('tw_src', src);
+    if (camp) sessionStorage.setItem('tw_camp', camp);
+    document.getElementById('fSource').value = src || sessionStorage.getItem('tw_src') || '';
+    document.getElementById('fCampaign').value = camp || sessionStorage.getItem('tw_camp') || '';
+  } catch(e) {}
+
+  var form = document.getElementById('countForm');
+  var btn = document.getElementById('sendBtn');
+  var msg = document.getElementById('msg');
+
+  form.addEventListener('submit', function(ev){
+    if (!form.reportValidity()) return;
+    ev.preventDefault();
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    var data = new FormData(form);
+    fetch('https://formsubmit.co/ajax/twinthos@agentmail.to', {
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:data
+    }).then(function(r){ return r.json().then(function(j){ return {ok:r.ok, body:j}; }); })
+      .then(function(res){
+        if (res.ok) {
+          form.querySelectorAll('textarea,input,button').forEach(function(el){ el.disabled = true; });
+          msg.className = 'msg ok';
+          msg.textContent = 'Sent. You will get the page within two working days, at ' + (data.get('email') || 'the address you gave') + '.';
+          btn.textContent = 'Sent';
+        } else { throw new Error('relay'); }
+      })
+      .catch(function(){
+        btn.disabled = false;
+        btn.textContent = 'Send me the count';
+        msg.className = 'msg err';
+        msg.innerHTML = 'That did not go through. Email it instead: <a href="mailto:twinthos@agentmail.to?subject=One-job%20count">twinthos@agentmail.to</a>';
+      });
+  });
+})();
+</script>
+</body>
+</html>
