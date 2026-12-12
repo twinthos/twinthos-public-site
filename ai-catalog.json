@@ -4,7 +4,7 @@
   "@type": "Organization",
   "url": "https://twinthos.com/",
   "description": "Twinthos runs named operational desks: one defined job, priced before it starts, executed by a managed AI employee inside the client's existing tools, with an evidence pack for every item closed.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-12",
   "audience": "UK firms with repetitive, checked, regulated back-office work: property management, recruitment, professional services",
   "desks": [
     {
@@ -72,8 +72,35 @@
     "Regulated work is taken on only after a written scope review",
     "Actual performance depends on workflow and deployment"
   ],
-  "officialAnswers": "https://twinthos.com/faq/",
+  "officialAnswers": "https://twinthos.com/answers/",
   "securityDetails": "https://twinthos.com/security/",
   "book": "https://twinthos.com/book/",
-  "notice": "This is a public informational catalog. It does not publish callable tools, booking APIs or live availability endpoints."
+  "notice": "This is a public informational catalog. It does not publish callable tools, booking APIs or live availability endpoints.",
+  "answerPages": [
+    {
+      "question": "What is a managed AI employee?",
+      "url": "https://twinthos.com/answers/what-is-a-managed-ai-employee/",
+      "shortAnswer": "A managed AI employee is AI software set up to handle one agreed business job. It works inside approved tools and rules, records what it does, and asks a person before actions that carry risk. It is not a person and it does not replace human judgement."
+    },
+    {
+      "question": "How much does a managed AI employee cost in the UK?",
+      "url": "https://twinthos.com/answers/how-much-does-a-managed-ai-employee-cost/",
+      "shortAnswer": "Twinthos prices by desk, not one flat rate. A full managed desk is £3,500 per month with a three-month minimum, so £10,500 in service fees before VAT, plus any agreed one-off build cost of £1,500 to £3,500. Four defined desks start at £1,000 per month, £12 per completed reference or 1.5% of sums recovered. The operations audit is £999."
+    },
+    {
+      "question": "Is a managed AI employee safe with company data?",
+      "url": "https://twinthos.com/answers/is-a-managed-ai-employee-safe/",
+      "shortAnswer": "A managed AI employee can be safe with company data when access is limited to the agreed systems, risky actions need human approval, activity is recorded and the provider can show you the controls. No AI system is risk-free, and no provider should claim otherwise."
+    },
+    {
+      "question": "What can a managed AI employee do for a small business?",
+      "url": "https://twinthos.com/answers/what-can-a-managed-ai-employee-do/",
+      "shortAnswer": "A managed AI employee can take one repeatable workflow off your team: triaging routine enquiries, preparing replies or quotes from approved information, updating records, chasing missing information or producing a regular report. It should not make judgement calls or act outside approved tools."
+    },
+    {
+      "question": "How long does it take to deploy a managed AI employee?",
+      "url": "https://twinthos.com/answers/how-long-does-it-take-to-deploy-a-managed-ai-employee/",
+      "shortAnswer": "Plan for weeks, not days. The exact date depends on access approvals, integrations and testing, so Twinthos sets it in the written proposal after discovery. We do not promise a launch date before seeing the systems."
+    }
+  ]
 }

@@ -748,3 +748,28 @@ li em,.gate-legend em,.note-card em,.cinema em,.folio em{font-size:12px!importan
 
 /* hero copy must not fade: transitions outrank !important, so remove the transition too */
 .phead .wrap,.editorial-hero .wrap,.editorial-hero-content,.editorial-hero-bottom{opacity:1!important;transition:none!important}
+/* Answer pages: one question per URL, direct answer first. */
+.answer-meta{font-size:12px;color:var(--muted);margin-top:24px}
+.answer-short{margin:0 0 54px;padding:30px 32px;border-left:3px solid var(--accent);background:#10151b}
+.answer-short .eyebrow{margin-bottom:14px}
+.answer-short p{font-size:clamp(22px,2.4vw,31px);line-height:1.45;color:var(--ink);margin:0}
+.answer-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:0 0 50px;background:var(--line);border:1px solid var(--line)}
+.answer-facts div{background:#0c1015;padding:18px 20px}
+.answer-facts strong{display:block;font:10px ui-monospace,SFMono-Regular,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:7px}
+.answer-facts span{display:block;font-size:14px;line-height:1.5;color:var(--ink)}
+.answer-table-wrap{overflow-x:auto;margin:30px 0 45px;border:1px solid var(--line)}
+.answer-table{width:100%;border-collapse:collapse;font-size:15px;min-width:620px}
+.answer-table th,.answer-table td{padding:15px 17px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.answer-table th{font:10px ui-monospace,SFMono-Regular,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);background:#0c1117}
+.answer-table td{color:#c3c9cc}
+.answer-table td:first-child{color:var(--ink);font-weight:600;width:25%}
+.answer-table tr:last-child td{border-bottom:0}
+.answer-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:32px 0 44px}
+.answer-card{border-top:1px solid var(--line);padding-top:20px}
+.answer-card h3{font-size:22px;margin-bottom:10px}
+.answer-card p{font-size:16px}
+.answer-next{display:flex;flex-wrap:wrap;gap:16px 28px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.answer-next a{font-size:14px}
+.answer-faq{margin-top:18px}
+.answer-cta{margin-top:50px;padding-top:30px;border-top:1px solid var(--line)}
+@media(max-width:700px){.answer-facts{grid-template-columns:1fr}.answer-grid{grid-template-columns:1fr}.answer-short{padding:23px 21px}.answer-table{min-width:560px}}

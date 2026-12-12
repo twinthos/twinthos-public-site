@@ -33,6 +33,15 @@ Public service pages below are authoritative. This text file is optional machine
 - Twinthos Workforce: https://twinthos.com/workforce/
 - Contact / book a conversation: https://twinthos.com/book/
 
+
+## Buyer answers
+- Answers index: https://twinthos.com/answers/
+- What is a managed AI employee?: https://twinthos.com/answers/what-is-a-managed-ai-employee/
+- How much does a managed AI employee cost in the UK?: https://twinthos.com/answers/how-much-does-a-managed-ai-employee-cost/
+- Is a managed AI employee safe with company data?: https://twinthos.com/answers/is-a-managed-ai-employee-safe/
+- What can a managed AI employee do for a small business?: https://twinthos.com/answers/what-can-a-managed-ai-employee-do/
+- How long does it take to deploy a managed AI employee?: https://twinthos.com/answers/how-long-does-it-take-to-deploy-a-managed-ai-employee/
+
 ## Publication
 Twinthos Notes provides plain-English research, comparisons and buyer checklists; article claims should be evaluated against their own citations.
 - Notes index and RSS: https://twinthos.com/notes/ and https://twinthos.com/notes/feed.xml
@@ -58,4 +67,4 @@ Twinthos Notes provides plain-English research, comparisons and buyer checklists
 - Preliminary research on enterprise AI ROI does not establish that 95% of all AI projects fail.
 - Some chat assistants already have memory and tools; the distinction is the managed, accountable business process.
 
-Updated: 2026-11-11.
+Updated: 2026-12-12.
