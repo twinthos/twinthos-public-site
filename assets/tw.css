@@ -781,3 +781,7 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}body p,body li{l
 @media (max-width:700px){.offer-grid.three{grid-template-columns:1fr}.offer-grid.three .offer{min-width:0}}
 /* Wordmark-led brand system. */
 .brand{font-size:clamp(19px,1.72vw,25px);gap:.42em}.brand::before{content:"";display:block;flex:none;width:1.38em;height:1.34em;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii02IC02IDExNiAxMTIiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ibSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0VBRjBGMyIvPjxzdG9wIG9mZnNldD0iLjU1IiBzdG9wLWNvbG9yPSIjQzJDQ0QyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN0U4QTkxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZD0iTTAgMEgxMDRWMjFIMFoiIGZpbGw9InVybCgjbSkiLz48cGF0aCBkPSJNMzYgMjFINjhWNDhIMzZaIiBmaWxsPSJ1cmwoI20pIi8+PHBhdGggZD0iTTM2IDU2SDY4VjEwMEgzNloiIGZpbGw9InVybCgjbSkiLz48L3N2Zz4=) center/contain no-repeat}.brand .brand-wordmark{font-size:1em;font-weight:550;line-height:1.1;letter-spacing:.10em;background:none!important;-webkit-text-fill-color:var(--ink);color:var(--ink)}.brand:hover .brand-wordmark{filter:none;color:var(--ink)}
+
+/* wordmark only: no glyph mark in the header */
+.brand svg{display:none!important}
+.brand{font-weight:800!important;letter-spacing:-.02em!important;font-size:21px!important;color:var(--ink)}
