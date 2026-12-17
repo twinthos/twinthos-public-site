@@ -51,7 +51,7 @@ button,input,textarea,select,dialog,video{border-radius:0}body,p,h1,h2,h3,figure
 .day i{display:grid;place-items:center;width:34%;aspect-ratio:1;background:var(--ink-2);transition:background .32s}
 .day i:after{content:'';display:block;width:40%;height:22%;border-left:1px solid var(--bg);border-bottom:1px solid var(--bg);transform:rotate(-45deg) translate(8%,-12%)}
 .day.missing{background:var(--panel);border-style:dashed;border-color:var(--line);color:var(--muted);transform:translateY(1px) scale(.955)}
-.day.missing em{color:var(--line-strong)}
+.day.missing em{color:var(--muted)}
 .day.missing i{background:transparent;border:1px solid var(--line-strong)}
 .day.missing i:after{width:38%;height:0;border:0;border-top:1px solid var(--line-strong);transform:none}
 @media(max-width:899px){.days{grid-template-columns:repeat(4,1fr);max-width:340px;margin:19px auto 24px;gap:10px}.day em{font-size:12px}}
