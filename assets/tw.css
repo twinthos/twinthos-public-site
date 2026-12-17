@@ -776,6 +776,7 @@ li em,.gate-legend em,.note-card em,.cinema em,.folio em{font-size:12px!importan
 
 /* Shared readable type and accessible navigation. */
 :root{--sans:Inter,system-ui,sans-serif}body{font-family:var(--sans);-webkit-font-smoothing:antialiased}body p,body li{letter-spacing:normal}.nav-in .brand{font-weight:680;letter-spacing:-.023em}.nav-in .nav-links a{letter-spacing:normal}body h1,body h2,body h3{font-family:var(--sans);letter-spacing:-.032em;overflow-wrap:break-word}body .phead .lede,body .article-body p{line-height:1.56}.o-name{overflow-wrap:anywhere}body .phead .eyebrow{font-size:max(13px,.9vw)}
-
 /* Interior layout fixes. */
 @media (max-width:700px){.offer-grid.three{grid-template-columns:1fr}.offer-grid.three .offer{min-width:0}}
+/* Wordmark-led brand system. */
+.brand{font-size:clamp(19px,1.72vw,25px);gap:.42em}.brand::before{content:"";display:block;flex:none;width:1.38em;height:1.34em;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii02IC02IDExNiAxMTIiPjxwYXRoIGQ9Ik0wIDBIMTA0VjIxSDBaIiBmaWxsPSIjNEQ4NkZGIi8+PHBhdGggZD0iTTM2IDIxSDY4VjQ4SDM2WiIgZmlsbD0iIzREODZGRiIvPjxwYXRoIGQ9Ik0zNiA1Nkg2OFYxMDBIMzZaIiBmaWxsPSIjNEQ4NkZGIi8+PC9zdmc+) center/contain no-repeat}.brand .brand-wordmark{font-size:1em;font-weight:550;line-height:1.1;letter-spacing:.10em;background:none!important;-webkit-text-fill-color:#F2F5F8;color:#F2F5F8}.brand:hover .brand-wordmark{filter:none;color:#9BC4FF}

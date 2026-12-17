@@ -59,3 +59,11 @@
 @media(max-width:370px){.mail strong{font-size:25px}.mail>span{font-size:13px}.note{font-size:13px;padding:.7em .9em}.mail{padding:5.5%}}
 
 @media(max-width:899px){.terms{margin-top:12px}}
+
+/* Wordmark-led identity: outlined TWINTHOS lockup on dark. */
+.mast .logo,.footline .logo{gap:0;flex:none}
+.logo img{display:block;width:auto;height:clamp(25px,2.22vw,33px);max-width:none}
+.footline .logo img{height:27px}
+@media(max-width:899px){.mast .logo img{height:24px}}
+@media(max-width:540px){.mast .logo img{height:18px}.footline .logo img{height:24px}}
+@media(max-width:370px){.mast .logo img{height:13px}.footline .logo img{height:22px}.mast .call .arr{display:none}}
