@@ -785,3 +785,6 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}body p,body li{l
 /* wordmark only: no glyph mark in the header */
 .brand svg{display:none!important}
 .brand{font-weight:800!important;letter-spacing:-.02em!important;font-size:21px!important;color:var(--ink)}
+
+.brand img{height:26px;width:auto;display:block}
+@media(max-width:560px){.brand img{height:22px}}
