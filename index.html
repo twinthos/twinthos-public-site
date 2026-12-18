@@ -17,34 +17,63 @@
 <meta property="og:image" content="https://twinthos.com/assets/reel/timesheet-4k-0.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/reel/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/reel/site.css?v=eda1585c1">
+<link rel="stylesheet" href="/assets/reel/site.css?v=20261218a">
+<link rel="stylesheet" href="/assets/motion.css?v=20261218a">
 <script>if(location.protocol==='http:'&&location.hostname==='twinthos.com')location.replace('https://twinthos.com'+location.pathname+location.search+location.hash);document.documentElement.classList.remove('no-js');</script>
-<script defer src="/assets/reel/site.js?v=eda1585c1"></script>
+<script defer src="/assets/reel/site.js?v=20261218a"></script>
+<script defer src="/assets/motion.js?v=20261218a"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://twinthos.com/#org","name":"Twinthos","url":"https://twinthos.com/","email":"twinthos@agentmail.to"},{"@type":"WebSite","@id":"https://twinthos.com/#site","url":"https://twinthos.com/","name":"Twinthos","inLanguage":"en-GB","publisher":{"@id":"https://twinthos.com/#org"}}]}</script>
 </head>
 <body id="top">
 <a href="#check" class="skip">Skip the film</a>
 <main id="main">
-<section class="theatre" id="film" aria-label="Twinthos invoice film">
-<div class="screen">
+<section class="theatre" id="film" aria-label="Twinthos invoice check">
 <header class="frame mast">
 <a href="#top" class="logo" aria-label="Twinthos home"><img src="/assets/reel/twinthos-lockup.svg" width="958" height="108" alt=""></a>
 <nav id="navigation" aria-label="Main"><a href="#check">Try the demo</a><a href="#desks">Other jobs</a><a href="/security/">Security</a><a href="/pricing/">Pricing</a><a href="/notes/">Notes</a></nav>
 <a class="call" href="/book/?interest=fit">Book a call <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a><button id="hamburger" aria-label="Show navigation" aria-expanded="false" aria-controls="navigation"><i></i></button>
 </header>
-<div class="show">
-<video id="film-player" muted autoplay loop playsinline webkit-playsinline preload="metadata" aria-label="Supplier invoice demonstration" aria-describedby="transcript" poster="/assets/reel/timesheet-4k-0.webp?v=mark3">
-<source src="/assets/reel/timesheet-mobile.mp4?v=mark3" media="(max-aspect-ratio: 4/5)" type="video/mp4">
-<source src="/assets/reel/timesheet-web.mp4?v=mark3" media="(max-width: 1150px) and (max-resolution: 1.4dppx)" type="video/mp4">
-<source src="/assets/reel/timesheet-4k.mp4?v=mark3" type="video/mp4">
-<source src="/assets/reel/timesheet-web.mp4?v=mark3" type="video/mp4"></video>
-<picture id="backup"><source media="(max-aspect-ratio: 4/5)" srcset="/assets/reel/timesheet-mobile-0.webp?v=mark3"><img src="/assets/reel/timesheet-4k-0.webp?v=mark3" width="1920" height="1080" alt="An invoice for 12 contractor days at £300 each, totalling £3,600."></picture>
-<div class="accessible"><h1>Twinthos checks supplier invoices before you pay.</h1><p id="transcript">In this example a supplier bills £3,600 for twelve contractor days. The order matches the invoice, but the signed timesheets cover only ten days. Twinthos flags the £600 difference, drafts an email and holds the invoice for your review. No money moves. You decide whether to send the email and authorise any payment.</p></div></div>
-<div class="frame transport"><div class="controls"><button id="play" aria-label="Pause film"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="pauseIcon" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="playIcon" d="M6 3 21 12 6 21Z"/></svg></button>
-<div class="timeline" role="group" aria-label="Jump to a scene"><button class="chapter" aria-pressed="true" aria-label="Invoice"><b>01</b>Invoice</button><button class="chapter" aria-pressed="false" aria-label="Timesheets"><b>02</b>Timesheets</button><button class="chapter" aria-pressed="false" aria-label="Gap"><b>03</b>Gap</button><button class="chapter" aria-pressed="false" aria-label="Draft"><b>04</b>Draft</button><button class="chapter" aria-pressed="false" aria-label="Review"><b>05</b>Review</button></div>
-<a href="/assets/reel/timesheet-4k.mp4?v=mark3" target="_blank" rel="noopener" class="quality" aria-label="Open full 4K film">4K <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
-<a href="#check" class="try">Try it yourself <span>↓</span></a></div>
-</div></section>
+
+<div class="frame hero">
+  <div class="hero-copy">
+    <p class="kicker"><i></i> Invoice check <span>/</span> Example</p>
+    <h1><span class="ln"><span class="ln-in">Would you pay</span></span><span class="ln"><span class="ln-in grade">this invoice?</span></span></h1>
+    <p class="hero-sub">Twinthos checks the bill against the order and the signed timesheets.</p>
+    <div class="hero-actions">
+      <a class="try" href="#check">Try it yourself <span aria-hidden="true">&#8595;</span></a>
+      <a class="call" href="/book/?interest=fit">Book a call <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a>
+    </div>
+    <p class="hero-note">One desk, &pound;1,000 a month. Fixed price, agreed before it starts.</p>
+  </div>
+
+  <div class="check" id="stage" data-beat="1" aria-hidden="true">
+    <article class="doc">
+      <div class="doc-top"><span>Supplier invoice</span><span>INV-0412</span></div>
+      <div class="doc-value"><span class="cur">&pound;</span><b id="amt">3,600</b></div>
+      <div class="doc-rule"></div>
+      <div class="checks">
+        <div class="chk" style="--i:0"><span>Order</span><b>12 contractor days at &pound;300</b><i></i></div>
+        <div class="chk" style="--i:1"><span>Rate</span><b>&pound;300.00 a day</b><i></i></div>
+      </div>
+      <div class="ts">
+        <div class="ts-top"><span>Signed timesheets</span><b id="tsCount">10 / 12</b></div>
+        <div class="ts-grid"><i class="on" style="--i:0"><em>01</em></i><i class="on" style="--i:1"><em>02</em></i><i class="on" style="--i:2"><em>03</em></i><i class="on" style="--i:3"><em>04</em></i><i class="on" style="--i:4"><em>05</em></i><i class="on" style="--i:5"><em>06</em></i><i class="on" style="--i:6"><em>07</em></i><i class="on" style="--i:7"><em>08</em></i><i class="on" style="--i:8"><em>09</em></i><i class="on" style="--i:9"><em>10</em></i><i class="off" style="--i:10"><em>11</em></i><i class="off" style="--i:11"><em>12</em></i></div>
+      </div>
+      <div class="doc-find"><span>To query</span><b id="gap">&pound;600</b></div>
+      <div class="doc-draft"><em>Draft to supplier</em><p>We have signed timesheets for 10 of the 12 days invoiced. Can you confirm the two days without sign-off?</p></div>
+      <div class="doc-note"><i></i>Held for your decision. No payment moves.</div>
+    </article>
+    <div class="doc-stamp">Held</div>
+  </div>
+</div>
+
+<div class="frame transport">
+  <div class="controls">
+    <button id="play" aria-label="Pause film"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="pauseIcon" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="playIcon" d="M6 3 21 12 6 21Z"/></svg></button>
+    <div class="timeline" role="group" aria-label="Jump to a scene"><button class="chapter" aria-pressed="true" aria-label="Invoice"><b>01</b>Invoice</button><button class="chapter" aria-pressed="false" aria-label="Timesheets"><b>02</b>Timesheets</button><button class="chapter" aria-pressed="false" aria-label="Gap"><b>03</b>Gap</button><button class="chapter" aria-pressed="false" aria-label="Draft"><b>04</b>Draft</button><button class="chapter" aria-pressed="false" aria-label="Review"><b>05</b>Review</button></div>
+  </div>
+</div>
+</section>
 <section id="check" class="tool"><span id="gate"></span><div class="frame lab">
 <div class="exercise reveal"><div class="kicker"><i></i> Supplier invoice demo</div><h2>How many days <br>were signed off?</h2><p>Keep the £3,600 invoice. Change the signed timesheets and see what Twinthos flags.</p>
 <div class="setting"><div class="quantity"><button id="minus" aria-label="One fewer signed day">−</button><output id="qty" for="delivered">10</output><button id="plus" aria-label="One more signed day">+</button></div><span>of 12 days billed</span></div>
@@ -68,6 +97,6 @@
 <article><h2>Which file <br>is missing?</h2><p>Twinthos tracks expiry dates and assembles a file for each property. You see which certificates are missing and who to contact.</p><a class="price" href="/desks/#d2">£1,500 a month <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a></article></div>
 </div><div class="terms"><span>Indicative desk prices. One-off build £1,500 to £3,500. VAT applies where due.</span><a href="/desks/">See all four desks <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a></div></div></div></section>
 <section class="how"><div class="frame explain"><div class="reveal"><div class="kicker"><i></i> Your controls</div><h2>Where does <br>the AI stop?</h2><p>You set the rules. Every completed job comes with a record of the checks, changes and approvals.</p></div><div class="choices reveal"><a href="/brain/"><span>Company Brain</span><strong>Your procedures</strong><svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a><a href="/workforce/"><span>The digital employee</span><strong>Its job and access</strong><svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a><a href="/security/"><span>AI security</span><strong>Your approval rules</strong><svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a></div></div></section>
-<section class="close"><div class="frame closing"><div class="reveal"><div class="kicker"><i></i> Operations audit</div><h2>What takes up <br>your week?</h2><p>For £999, we map your recurring work and show you which job to hand over first. You keep the plan.</p><div class="buttons"><a href="/book/?interest=fit" class="call">Book a call <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a><a class="inline" href="/operations-audit/">See the audit <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a></div><small>The £999 counts towards your first managed-service month if you proceed within 30 days of receiving the audit. VAT applies where due.</small></div><div class="seal" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i><i style="--i:28"></i><i style="--i:29"></i><i style="--i:30"></i><i style="--i:31"></i><i style="--i:32"></i><svg class="sig" viewBox="-6 -6 116 112" aria-hidden="true" fill="currentColor"><path d="M0 0H104V21H0Z"/><path d="M36 21H68V48H36Z"/><path d="M36 56H68V100H36Z"/></svg></div></div></section></main>
+<section class="close"><div class="frame closing"><div class="reveal"><div class="kicker"><i></i> Operations audit</div><h2>What takes up <br>your week?</h2><p>For £999, we map your recurring work and show you which job to hand over first. You keep the plan.</p><div class="buttons"><a href="/book/?interest=fit" class="call">Book a call <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a><a class="inline" href="/operations-audit/">See the audit <svg viewBox="0 0 24 24" fill="none" class="arr" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2"/></svg></a></div><small>The £999 counts towards your first managed-service month if you proceed within 30 days of receiving the audit. VAT applies where due.</small></div><div class="seal" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i><i style="--i:28"></i><i style="--i:29"></i><i style="--i:30"></i><i style="--i:31"></i><i style="--i:32"></i><svg class="sig" viewBox="0 0 700 1000" aria-hidden="true" fill="currentColor"><path d="M150 0H700V850L550 1000H0V150Z"/></svg></div></div></section></main>
 <footer><div class="frame"><div class="footline"><a href="#top" class="logo"><img src="/assets/reel/twinthos-lockup.svg" width="958" height="108" alt="Twinthos"></a><nav aria-label="Footer"><a href="/desks/">Desks</a><a href="/pricing/">Pricing</a><a href="/notes/">Notes</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav><a href="#top">Back to top ↑</a></div><div class="legal"><span>© Twinthos · A trading name of Tyson Mandela, Bath, England</span><a href="mailto:twinthos@agentmail.to">twinthos@agentmail.to</a></div></div></footer>
 </body></html>
