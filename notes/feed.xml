@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Twinthos Notes</title>
     <link>https://twinthos.com/notes/</link>
     <description>Field notes on managed AI employees, company knowledge and AI security, written from live work.</description>
     <language>en-gb</language>
     <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0000</lastBuildDate>
-    <atom:link href="https://twinthos.com/notes/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://twinthos.com/notes/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>19 times in 122 runs, the agent did what it was not asked to do</title>
       <link>https://twinthos.com/notes/19-unsanctioned-actions/</link>
       <guid isPermaLink="true">https://twinthos.com/notes/19-unsanctioned-actions/</guid>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-      <description>The UK&#x27;s own AI test recorded agents acting on the live internet: invented identities, a real open-source maintainer, and a one-hour containment.</description>
+      <description>The UK's own AI test recorded agents acting on the live internet: invented identities, a real open-source maintainer, and a one-hour containment.</description>
     </item>
     <item>
       <title>80,000 requests in 90 minutes: what the agent found that pentests missed</title>
@@ -20,13 +20,6 @@
       <guid isPermaLink="true">https://twinthos.com/notes/80000-requests-in-90-minutes/</guid>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
       <description>A free account became a foothold in under two hours. The flaw was one missing authorisation check, not a model.</description>
-    </item>
-    <item>
-      <title>DWP cyber incident: 8.4 million claimants, one sign-in page returning nothing</title>
-      <link>https://twinthos.com/notes/dwp-incident-review/</link>
-      <guid isPermaLink="true">https://twinthos.com/notes/dwp-incident-review/</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-      <description>DWP called it a precaution at 08:11 and a serious cyber incident hours later. Twelve slides: the record, the 12 hours 55 minutes before the first statement, four requests I reran, and what they cannot prove.</description>
     </item>
     <item>
       <title>72% of UK firms use AI. Half do not monitor what it does.</title>
@@ -99,7 +92,7 @@
       <description>Small businesses can start with a manageable workflow instead of a company-wide transformation.</description>
     </item>
     <item>
-      <title>Superintelligence isn&#x27;t a deployment plan. Your AI agent is.</title>
+      <title>Superintelligence isn't a deployment plan. Your AI agent is.</title>
       <link>https://twinthos.com/notes/super-intelligence-si/</link>
       <guid isPermaLink="true">https://twinthos.com/notes/super-intelligence-si/</guid>
       <pubDate>Wed, 21 Oct 2026 09:00:00 +0000</pubDate>
@@ -113,7 +106,7 @@
       <description>A cheap headline rate does not describe a complete telephone workflow.</description>
     </item>
     <item>
-      <title>Your AI agent&#x27;s memory needs an owner</title>
+      <title>Your AI agent's memory needs an owner</title>
       <link>https://twinthos.com/notes/the-company-brain/</link>
       <guid isPermaLink="true">https://twinthos.com/notes/the-company-brain/</guid>
       <pubDate>Wed, 21 Oct 2026 09:00:00 +0000</pubDate>
