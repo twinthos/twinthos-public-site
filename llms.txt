@@ -50,6 +50,7 @@ Twinthos Notes provides plain-English research, comparisons and buyer checklists
 - Questions to ask before buying an AI agent: https://twinthos.com/notes/questions-to-ask-managed-ai-agent/
 - AI employee operational costs: https://twinthos.com/notes/cost-of-an-ai-employee/
 - Comparing the cost of a defined workflow: https://twinthos.com/notes/digital-employee-cost/
+- AI invoice checking: what it catches before you pay: https://twinthos.com/notes/ai-invoice-checking/
 - Why AI projects may fail to create value: https://twinthos.com/notes/why-ai-automations-fail/
 - What a business knowledge base should do: https://twinthos.com/notes/the-company-brain/
 - 80,000 requests in 90 minutes: what the agent found that pentests missed: https://twinthos.com/notes/80000-requests-in-90-minutes/
