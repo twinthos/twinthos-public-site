@@ -4,7 +4,7 @@
   "@type": "Organization",
   "url": "https://twinthos.com/",
   "description": "Twinthos runs named operational desks: one defined job, priced before it starts, executed by a managed AI employee inside the client's existing tools, with an evidence pack for every item closed.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-26",
   "audience": "UK firms with repetitive, checked, regulated back-office work: property management, recruitment, professional services",
   "desks": [
     {
@@ -101,6 +101,18 @@
       "question": "How long does it take to deploy a managed AI employee?",
       "url": "https://twinthos.com/answers/how-long-does-it-take-to-deploy-a-managed-ai-employee/",
       "shortAnswer": "Plan for weeks, not days. The exact date depends on access approvals, integrations and testing, so Twinthos sets it in the written proposal after discovery. We do not promise a launch date before seeing the systems."
+    }
+  ],
+  "topicGuides": [
+    {
+      "topic": "AI agents",
+      "url": "https://twinthos.com/ai-agents/",
+      "shortAnswer": "An AI agent is software that uses a model to plan and complete steps toward a goal, using tools such as email, a browser or business systems. Before one is allowed to act, it needs a defined job, limited access, activity records and a named person who can stop it."
+    },
+    {
+      "topic": "AI cyber security",
+      "url": "https://twinthos.com/ai-cyber-security/",
+      "shortAnswer": "AI cyber security is the work of protecting systems with AI and protecting the AI systems and agents a business uses. For agents, the priority is limited access, approved tools, activity records and human approval for consequential actions."
     }
   ]
 }

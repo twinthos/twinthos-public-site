@@ -22,6 +22,10 @@ Public service pages below are authoritative. This text file is optional machine
 - Managed desk: £3,500 per month is the ceiling for one agreed job with full maintenance and a three-month minimum; the four defined desks are priced lower. Exact scope and any third-party costs are set out in the proposal. https://twinthos.com/pricing/
 - A customer does not have to purchase the Operations Audit before discussing the managed service. https://twinthos.com/faq/
 
+## Topic guides
+- AI agents: what they are, business examples, limits and controls: https://twinthos.com/ai-agents/
+- AI cyber security: using AI for defence and securing AI agents: https://twinthos.com/ai-cyber-security/
+
 ## Key official pages
 - Home: https://twinthos.com/
 - How the service works: https://twinthos.com/how-it-works/
@@ -67,4 +71,4 @@ Twinthos Notes provides plain-English research, comparisons and buyer checklists
 - Preliminary research on enterprise AI ROI does not establish that 95% of all AI projects fail.
 - Some chat assistants already have memory and tools; the distinction is the managed, accountable business process.
 
-Updated: 2026-12-12.
+Updated: 2026-12-26.
