@@ -114,5 +114,22 @@
       "url": "https://twinthos.com/ai-cyber-security/",
       "shortAnswer": "AI cyber security is the work of protecting systems with AI and protecting the AI systems and agents a business uses. For agents, the priority is limited access, approved tools, activity records and human approval for consequential actions."
     }
+  ],
+  "supportingNotes": [
+    {
+      "topic": "Prompt injection",
+      "url": "https://twinthos.com/notes/prompt-injection-for-business/",
+      "shortAnswer": "Prompt injection is an application flaw that treats text inside an email, PDF, web page or tool result as an instruction. Limit what the agent can do at the tool, separate untrusted content from instructions and require human approval for consequential actions."
+    },
+    {
+      "topic": "Shadow AI",
+      "url": "https://twinthos.com/notes/shadow-ai/",
+      "shortAnswer": "Shadow AI is AI use for work outside the tools a business has approved. Find the real work, classify it by data and action, offer an approved route and keep the rules short enough to follow."
+    },
+    {
+      "topic": "AI policy for a small business",
+      "url": "https://twinthos.com/notes/ai-policy-for-small-business/",
+      "shortAnswer": "A small business AI policy is a short written rule set covering approved tools, data that must stay out, human review, approval for consequential actions, a named owner and a review date."
+    }
   ]
 }

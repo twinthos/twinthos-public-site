@@ -54,6 +54,9 @@ Twinthos Notes provides plain-English research, comparisons and buyer checklists
 - Questions to ask before buying an AI agent: https://twinthos.com/notes/questions-to-ask-managed-ai-agent/
 - AI employee operational costs: https://twinthos.com/notes/cost-of-an-ai-employee/
 - Comparing the cost of a defined workflow: https://twinthos.com/notes/digital-employee-cost/
+- Prompt injection for business: what it is and how to stop it: https://twinthos.com/notes/prompt-injection-for-business/
+- Shadow AI: what your team uses without telling you: https://twinthos.com/notes/shadow-ai/
+- An AI policy for a small business: what to write down: https://twinthos.com/notes/ai-policy-for-small-business/
 - AI invoice checking: what it catches before you pay: https://twinthos.com/notes/ai-invoice-checking/
 - Why AI projects may fail to create value: https://twinthos.com/notes/why-ai-automations-fail/
 - What a business knowledge base should do: https://twinthos.com/notes/the-company-brain/
